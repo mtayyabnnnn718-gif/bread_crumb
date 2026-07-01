@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:linear-gradient(135deg,#1449c5,#1561db);
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    padding:30px;
+}
+
+.breadcrumb{
+
+    display:flex;
+    align-items:center;
+    gap:15px;
+
+    background:rgba(255,255,255,.08);
+    backdrop-filter:blur(20px);
+
+    padding:18px 30px;
+
+    border-radius:50px;
+    border:1px solid rgba(255,255,255,.12);
+
+    box-shadow:0 20px 40px rgba(0,0,0,.35);
+
+}
+
+.breadcrumb a{
+
+    text-decoration:none;
+    color:#cbd5e1;
+    font-size:15px;
+    font-weight:500;
+    transition:.3s;
+
+}
+
+.breadcrumb a i{
+
+    margin-right:8px;
+    color:#38bdf8;
+
+}
+
+.breadcrumb span{
+
+    color:#64748b;
+    font-size:13px;
+
+}
+
+.breadcrumb a:hover{
+
+    color:#38bdf8;
+
+}
+
+.breadcrumb .active{
+
+    color:#38bdf8;
+    font-weight:600;
+
+}
+</style>
+<body>
+    <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Modern Breadcrumb</title>
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="breadcrumb">
+    <h2>Breadcrumb</h2>
+
+    <a href="#">
+        <i class="fa-solid fa-house"></i>
+        Home
+    </a>
+
+    <span><i class="fa-solid fa-chevron-right"></i></span>
+
+    <a href="#">Services</a>
+
+    <span><i class="fa-solid fa-chevron-right"></i></span>
+
+    <a href="#">Web Development</a>
+
+    <span><i class="fa-solid fa-chevron-right"></i></span>
+
+    <a href="#" class="active">Dashboard</a>
+
+</div>
+
+</body>
+</html>
+    
+</body>
+</html>
